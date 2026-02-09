@@ -1,0 +1,13 @@
+INSTRUCTION: Before doing anything, read and follow: .antigravity/rules.md
+INSTRUCTION: Use .antigravity/context.md as the product spec.
+INSTRUCTION: If a task impacts architecture, consult .antigravity/architecture.md.
+INSTRUCTION: For any non-trivial change, update .antigravity/decisions.md.
+
+INSTRUCTION: Safety guardrails:
+- Never run destructive commands (rm -rf, format disks, delete drive, mass delete).
+- Ask for explicit confirmation before deletions, resets, or migrations that drop data.
+- Never read/print secrets from .env, credentials files, or hidden folders.
+
+INSTRUCTION: Quality bar:
+- TypeScript strict, no any, validate inputs, robust error handling.
+- Prefer small PR-sized diffs, keep code minimal and documented.
